@@ -17,3 +17,5 @@ Finds recorded depend on finds liaison officers' capacity, not only on detecting
 Licence: CC BY 4.0 for the data compilation and code. Google Trends and PAS data remain subject to their providers' terms.
 
 AI use: I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped collect the data and prepare the analysis code.
+
+[File-specific terms and current download](REUSE.md)
